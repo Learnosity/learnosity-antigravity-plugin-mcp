@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "learnosity-build-aide",
   "displayName": "Learnosity Build Aide",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build Learnosity integrations with answers from Learnosity's own documentation, API references and integration Skills, with citations.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
