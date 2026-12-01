@@ -5,7 +5,7 @@
 ![MCP: Streamable HTTP](https://img.shields.io/badge/MCP-Streamable_HTTP-01313E)
 ![Auth: none](https://img.shields.io/badge/auth-none-01313E)
 ![Tools: read-only](https://img.shields.io/badge/tools-read--only-01313E)
-![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-EB3C3F)
+![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-EB3C3F)
 
 Install the plugin and your agent can answer from Learnosity's own documentation, API references
 and guided integration Skills. There is no account to create, no API key to paste and no
@@ -79,4 +79,4 @@ Also published in the
 ## License
 
 The source code of this plugin is licensed under the
-[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html). See `LICENSE`.
+[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). See `LICENSE`.

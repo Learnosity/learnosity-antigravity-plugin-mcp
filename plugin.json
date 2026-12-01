@@ -16,7 +16,7 @@
   },
   "homepage": "https://help.learnosity.com/hc/en-us/sections/39503070619933",
   "repository": "https://github.com/Learnosity/learnosity-antigravity-plugin-mcp",
-  "license": "GPL-3.0-only",
+  "license": "Apache-2.0",
   "keywords": [
     "learnosity",
     "mcp",
