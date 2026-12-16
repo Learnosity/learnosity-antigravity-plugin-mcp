@@ -31,7 +31,7 @@ configuration file to edit.
 2. Ask your agent, for example:
    *"How do I sign an Items API request in Node.js?"*
 
-The plugin connects to the remote server at `https://mcp.learnosity.com/build/build-aide`. It bundles
+The plugin connects to the remote server at `https://mcp.learnosity.com/build/build-aide?src=antigravity`. It bundles
 no server code.
 
 ## Tools
